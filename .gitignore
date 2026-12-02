@@ -1,3 +1,7 @@
 venv/
 har_obsluga/
 .env
+__pycache__/
+.pytest_cache/
+docs/
+tests/
